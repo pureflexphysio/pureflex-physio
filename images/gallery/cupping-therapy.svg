@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Cupping therapy treatment">
+  <rect width="900" height="560" rx="24" fill="#fff5f1"/>
+  <text x="52" y="95" font-family="Poppins, Arial" font-size="76" font-weight="800" fill="#cf4f57">CUPPING</text>
+  <text x="56" y="166" font-family="Poppins, Arial" font-size="64" font-weight="300" fill="#cf4f57">THERAPY</text>
+  <path d="M78 432c135-115 315-162 535-142 94 8 162 45 216 102v168H78z" fill="#e7ae93"/>
+  <path d="M102 435c135-90 295-122 502-101 86 9 152 36 205 80" fill="none" stroke="#d88f75" stroke-width="18" stroke-linecap="round"/>
+  <g fill="#f8ffff" fill-opacity=".55" stroke="#cfd8dc" stroke-width="8">
+    <path d="M366 250c45 0 78 34 73 80-4 39-26 70-73 70s-69-31-73-70c-5-46 28-80 73-80z"/>
+    <path d="M512 238c45 0 78 34 73 80-4 39-26 70-73 70s-69-31-73-70c-5-46 28-80 73-80z"/>
+    <path d="M652 264c42 0 72 31 67 74-4 36-24 64-67 64s-63-28-67-64c-5-43 25-74 67-74z"/>
+  </g>
+</svg>

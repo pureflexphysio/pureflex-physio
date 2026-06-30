@@ -218,11 +218,21 @@ grid-template-columns:1fr;
     grid-template-columns:repeat(2,1fr);
 }
 
+.gallery-item-wide{
+    grid-column:span 2;
+}
+
 @media(max-width:768px){
 
 .gallery-container{
 
 grid-template-columns:1fr;
+
+}
+
+.gallery-item-wide{
+
+grid-column:span 1;
 
 }
 

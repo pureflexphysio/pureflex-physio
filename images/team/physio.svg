@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-label="Physiotherapist">
+  <rect width="720" height="560" rx="28" fill="#f0fdf4"/>
+  <circle cx="255" cy="160" r="62" fill="#f0c7ac"/>
+  <path d="M172 505c18-190 62-278 132-278s114 88 132 278z" fill="#16A34A"/>
+  <path d="M500 120v350" stroke="#111827" stroke-width="16" stroke-linecap="round"/>
+  <path d="M455 190h90M445 250h110M455 310h90" stroke="#16A34A" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="500" cy="95" r="38" fill="#dff7e8"/>
+  <text x="360" y="520" text-anchor="middle" font-family="Poppins, Arial" font-size="34" font-weight="800" fill="#111827">Expert Physiotherapy Care</text>
+</svg>

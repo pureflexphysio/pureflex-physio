@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Ankle pain treatment">
+  <defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#101828"/><stop offset="1" stop-color="#2f80ed"/></linearGradient><radialGradient id="hot"><stop stop-color="#fff"/><stop offset=".35" stop-color="#ff6b35"/><stop offset="1" stop-color="#ff2d20" stop-opacity="0"/></radialGradient></defs>
+  <rect width="900" height="560" rx="24" fill="url(#bg)"/>
+  <path d="M220 132c20 95 42 174 75 246 19 42 55 57 124 49l199-23c45-5 50-67 6-80l-185-56c-22-7-35-22-44-43l-54-126" fill="#d6e8f6"/>
+  <path d="M250 432h405" stroke="#ccd6dd" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="401" cy="332" r="108" fill="url(#hot)"/>
+  <text x="450" y="505" text-anchor="middle" font-family="Poppins, Arial" font-size="58" font-weight="800" fill="#fff">Ankle Pain</text>
+</svg>

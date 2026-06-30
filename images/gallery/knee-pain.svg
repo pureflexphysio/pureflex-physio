@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Knee pain treatment">
+  <defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#031b5f"/><stop offset="1" stop-color="#0867d8"/></linearGradient><radialGradient id="hot"><stop stop-color="#fff"/><stop offset=".35" stop-color="#ff6384"/><stop offset="1" stop-color="#ff2d55" stop-opacity="0"/></radialGradient></defs>
+  <rect width="900" height="560" rx="24" fill="url(#bg)"/>
+  <path d="M407 40c-31 114-27 211 13 292 18 37 13 83-11 128l-29 55" stroke="#9fd9ff" stroke-width="62" fill="none" stroke-linecap="round"/>
+  <path d="M532 42c-12 90-36 170-72 240-28 55-21 102 32 139l92 64" stroke="#9fd9ff" stroke-width="62" fill="none" stroke-linecap="round"/>
+  <circle cx="454" cy="296" r="126" fill="url(#hot)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity=".75" stroke-width="8" stroke-linecap="round">
+    <path d="M392 284h122M416 250c28 28 67 28 96 0M416 332c28-28 67-28 96 0"/>
+  </g>
+  <text x="450" y="510" text-anchor="middle" font-family="Poppins, Arial" font-size="58" font-weight="800" fill="#fff">Knee Pain</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Common body pain conditions">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d9f5ff"/><stop offset="1" stop-color="#0f3f8a"/></linearGradient>
+    <radialGradient id="hot"><stop stop-color="#fff"/><stop offset=".35" stop-color="#ff5555"/><stop offset="1" stop-color="#ff1f1f" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="900" height="560" rx="24" fill="url(#bg)"/>
+  <g fill="none" stroke="#dff8ff" stroke-width="12" stroke-linecap="round">
+    <path d="M450 70v360M410 110h80M395 170h110M385 230h130M400 290h100"/>
+    <path d="M450 150c-90 20-150 105-170 210M450 150c90 20 150 105 170 210"/>
+    <path d="M310 360l-55 100M590 360l55 100M388 430l-45 75M512 430l45 75"/>
+  </g>
+  <g opacity=".95">
+    <circle cx="348" cy="188" r="70" fill="url(#hot)"/>
+    <circle cx="540" cy="245" r="78" fill="url(#hot)"/>
+    <circle cx="448" cy="395" r="88" fill="url(#hot)"/>
+    <circle cx="645" cy="456" r="72" fill="url(#hot)"/>
+  </g>
+  <text x="450" y="520" text-anchor="middle" font-family="Poppins, Arial" font-size="44" font-weight="800" fill="#fff">Pain Conditions</text>
+</svg>

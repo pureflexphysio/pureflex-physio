@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Neck pain physiotherapy">
+  <defs><linearGradient id="b" x1="0" x2="1"><stop stop-color="#edf7fb"/><stop offset="1" stop-color="#1a5c82"/></linearGradient><radialGradient id="r"><stop stop-color="#fff"/><stop offset=".32" stop-color="#ff6b3d"/><stop offset="1" stop-color="#ff3b30" stop-opacity="0"/></radialGradient></defs>
+  <rect width="900" height="560" rx="24" fill="url(#b)"/>
+  <circle cx="454" cy="134" r="72" fill="#d8e9ef"/>
+  <path d="M405 190c-40 48-58 105-58 185h214c0-80-18-137-58-185z" fill="#d8e9ef"/>
+  <g fill="none" stroke="#344b60" stroke-width="10" stroke-linecap="round">
+    <path d="M454 180v210M420 210h68M410 250h88M408 292h92M422 335h64"/>
+    <path d="M400 238c-56 38-94 84-116 138M508 238c56 38 94 84 116 138"/>
+  </g>
+  <circle cx="454" cy="238" r="105" fill="url(#r)"/>
+  <text x="450" y="500" text-anchor="middle" font-family="Poppins, Arial" font-size="58" font-weight="800" fill="#fff">Neck Pain</text>
+</svg>

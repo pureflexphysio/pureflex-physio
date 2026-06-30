@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Back pain consultation">
+  <defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#c9edff"/><stop offset="1" stop-color="#2878c5"/></linearGradient><radialGradient id="hot"><stop stop-color="#fff"/><stop offset=".35" stop-color="#ff3d3d"/><stop offset="1" stop-color="#ff3d3d" stop-opacity="0"/></radialGradient></defs>
+  <rect width="900" height="560" rx="24" fill="url(#bg)"/>
+  <text x="48" y="94" font-family="Poppins, Arial" font-size="72" font-weight="900" fill="#063d85">BACK</text>
+  <text x="48" y="160" font-family="Poppins, Arial" font-size="72" font-weight="900" fill="#063d85">PAIN?</text>
+  <text x="54" y="222" font-family="Poppins, Arial" font-size="34" font-weight="700" fill="#05306d">Consult with us</text>
+  <path d="M560 80c-70 35-114 103-130 206-11 76-38 137-82 185 118 30 248 15 345-44-36-58-48-113-37-166 15-74-13-139-96-181z" fill="#9fd0e9"/>
+  <path d="M562 128v275" stroke="#e9fbff" stroke-width="12" stroke-linecap="round"/>
+  <path d="M562 128v275" stroke="#ff3b30" stroke-width="8" stroke-linecap="round" stroke-dasharray="18 17"/>
+  <circle cx="560" cy="296" r="108" fill="url(#hot)"/>
+</svg>

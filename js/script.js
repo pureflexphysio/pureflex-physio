@@ -50,3 +50,17 @@ function setActiveNavLink() {
 
 window.addEventListener("scroll", setActiveNavLink);
 window.addEventListener("load", setActiveNavLink);
+
+document.querySelectorAll(".gallery-item img").forEach((image) => {
+
+    image.addEventListener("error", () => {
+
+        const imageBox = image.closest(".gallery-item");
+
+        image.classList.add("image-error");
+        imageBox.classList.add("image-missing");
+        imageBox.setAttribute("data-image-name", `${image.alt} image not found`);
+
+    });
+
+});
